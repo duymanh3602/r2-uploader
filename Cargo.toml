@@ -12,3 +12,5 @@ worker = { version = "0.7", features = ['http', 'axum'] }
 worker-macros = { version = "0.7", features = ['http'] }
 axum = { version = "0.8", default-features = false }
 tower-service = "0.3.3"
+serde = "1.0.228"
+serde_json = "1.0.149"

@@ -4,3 +4,7 @@ compatibility_date = "2026-02-04"
 
 [build]
 command = "cargo install -q worker-build@^0.7 && worker-build --release"
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "rust-bucket"
